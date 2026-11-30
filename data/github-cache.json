@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:32:26.316886+00:00",
+  "generated_at": "2026-11-30T05:01:43.325497+00:00",
   "profile": {
     "login": "night-slayer18",
     "name": "Samanuai A",
@@ -13,7 +13,7 @@
     "public_repos": 31
   },
   "stats": {
-    "total_stars": 68,
+    "total_stars": 69,
     "total_forks": 16,
     "total_repos": 31,
     "top_languages": [
@@ -74,12 +74,12 @@
         "color": "#555555"
       }
     ],
-    "contribution_streak": 364,
-    "total_contributions": 2064,
-    "total_commits": 2014,
+    "contribution_streak": 365,
+    "total_contributions": 2002,
+    "total_commits": 1953,
     "total_prs": 29,
     "total_issues": 1,
-    "repos_contributed_to": 21,
+    "repos_contributed_to": 20,
     "calendar_weeks": [
       {
         "days": [
@@ -826,6 +826,11 @@
         "days": [
           {
             "date": "2026-11-29",
+            "count": 3,
+            "level": 2
+          },
+          {
+            "date": "2026-11-30",
             "count": 0,
             "level": 0
           }
@@ -841,7 +846,7 @@
       "description": "A powerful command-line interface (CLI) tool for LeetCode, enabling developers to fetch coding problems, submit solutions, manage accounts, and streamline competitive programming workflows directly from the terminal.",
       "html_url": "https://github.com/night-slayer18/leetcode-cli",
       "homepage": "https://night-slayer18.github.io/leetcode-cli/",
-      "stargazers_count": 59,
+      "stargazers_count": 60,
       "forks_count": 14,
       "language": "TypeScript",
       "lang_bytes": [
@@ -869,7 +874,7 @@
       ],
       "latest_release": "v3.6.3",
       "release_date": "2026-11-15T11:58:20Z",
-      "updated_at": "2026-11-18T13:50:40Z",
+      "updated_at": "2026-11-30T00:53:44Z",
       "featured": true,
       "isOpenSyntax": false
     },
