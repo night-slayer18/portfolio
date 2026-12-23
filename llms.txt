@@ -8,7 +8,7 @@
 - **LinkedIn**: https://www.linkedin.com/in/samanuaia257/
 - **Email**: samanuaia257@gmail.com
 - **Location**: Kochi, Kerala
-- **Telemetry Updated**: 2026-12-22T04:49:17.564930+00:00
+- **Telemetry Updated**: 2026-12-23T03:58:15.018223+00:00
 
 ---
 
@@ -18,26 +18,26 @@ Samanuai A is an open-source software engineer, systems architect, and the found
 ---
 
 ## Live Engineering Telemetry (Auto-Aggregated)
-- **Active Commit Streak**: 366 consecutive days 🔥
-- **Total Contributions (Past Year)**: 1,932
-- **Total Commits**: 1,888
+- **Active Commit Streak**: 367 consecutive days 🔥
+- **Total Contributions (Past Year)**: 2,004
+- **Total Commits**: 1,960
 - **Pull Requests Merged/Opened**: 27
-- **Total Repositories Aggregated**: 31
+- **Total Repositories Aggregated**: 32
 - **Total Stars Earned**: 70★
 - **Total Community Forks**: 16⑂
-- **Repositories Contributed To**: 17
+- **Repositories Contributed To**: 18
 
 ---
 
 ## Primary Technology Stack (By Verified Code Byte Volume)
-- **TypeScript**: 34.3% of codebase (2.54 MB across 8 repositories)
-- **Java**: 20.0% of codebase (1.49 MB across 3 repositories)
-- **Go**: 12.9% of codebase (0.95 MB across 5 repositories)
-- **Python**: 12.6% of codebase (0.94 MB across 5 repositories)
-- **CSS**: 7.3% of codebase (0.55 MB across 1 repositories)
-- **HTML**: 5.4% of codebase (0.4 MB across 1 repositories)
-- **JavaScript**: 2.5% of codebase (0.19 MB across 2 repositories)
-- **C**: 2.4% of codebase (0.18 MB across 1 repositories)
+- **TypeScript**: 30.2% of codebase (2.54 MB across 8 repositories)
+- **Java**: 17.6% of codebase (1.49 MB across 3 repositories)
+- **Rust**: 11.5% of codebase (0.97 MB across 1 repositories)
+- **Go**: 11.3% of codebase (0.95 MB across 5 repositories)
+- **Python**: 11.1% of codebase (0.94 MB across 5 repositories)
+- **CSS**: 6.5% of codebase (0.55 MB across 1 repositories)
+- **HTML**: 4.8% of codebase (0.4 MB across 1 repositories)
+- **JavaScript**: 2.2% of codebase (0.19 MB across 2 repositories)
 
 ### Core Technical Competencies & Specializations
 - **CLI & TUI Architecture**: Terminal user interface frameworks, keyboard-driven navigation engines, ANSI/VT100 rendering, and POSIX terminal toolchains.
