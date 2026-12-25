@@ -8,7 +8,7 @@
 - **LinkedIn**: https://www.linkedin.com/in/samanuaia257/
 - **Email**: samanuaia257@gmail.com
 - **Location**: Kochi, Kerala
-- **Telemetry Updated**: 2026-12-24T04:02:55.976541+00:00
+- **Telemetry Updated**: 2026-12-25T03:49:33.368975+00:00
 
 ---
 
@@ -18,9 +18,9 @@ Samanuai A is an open-source software engineer, systems architect, and the found
 ---
 
 ## Live Engineering Telemetry (Auto-Aggregated)
-- **Active Commit Streak**: 368 consecutive days 🔥
-- **Total Contributions (Past Year)**: 2,007
-- **Total Commits**: 1,963
+- **Active Commit Streak**: 369 consecutive days 🔥
+- **Total Contributions (Past Year)**: 2,034
+- **Total Commits**: 1,990
 - **Pull Requests Merged/Opened**: 27
 - **Total Repositories Aggregated**: 32
 - **Total Stars Earned**: 70★
@@ -30,13 +30,13 @@ Samanuai A is an open-source software engineer, systems architect, and the found
 ---
 
 ## Primary Technology Stack (By Verified Code Byte Volume)
-- **TypeScript**: 30.2% of codebase (2.54 MB across 8 repositories)
-- **Java**: 17.6% of codebase (1.49 MB across 3 repositories)
-- **Rust**: 11.5% of codebase (0.97 MB across 1 repositories)
-- **Go**: 11.3% of codebase (0.95 MB across 5 repositories)
-- **Python**: 11.1% of codebase (0.94 MB across 5 repositories)
-- **CSS**: 6.5% of codebase (0.55 MB across 1 repositories)
-- **HTML**: 4.8% of codebase (0.4 MB across 1 repositories)
+- **TypeScript**: 29.3% of codebase (2.54 MB across 8 repositories)
+- **Java**: 17.1% of codebase (1.49 MB across 3 repositories)
+- **Rust**: 14.2% of codebase (1.23 MB across 1 repositories)
+- **Go**: 11.0% of codebase (0.95 MB across 5 repositories)
+- **Python**: 10.8% of codebase (0.94 MB across 5 repositories)
+- **CSS**: 6.3% of codebase (0.55 MB across 1 repositories)
+- **HTML**: 4.6% of codebase (0.4 MB across 1 repositories)
 - **JavaScript**: 2.2% of codebase (0.19 MB across 2 repositories)
 
 ### Core Technical Competencies & Specializations
