@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:14:55.076982+00:00",
+  "generated_at": "2026-12-30T04:05:08.930819+00:00",
   "profile": {
     "login": "night-slayer18",
     "name": "Samanuai A",
@@ -13,7 +13,7 @@
     "public_repos": 32
   },
   "stats": {
-    "total_stars": 71,
+    "total_stars": 72,
     "total_forks": 16,
     "total_repos": 32,
     "top_languages": [
@@ -21,14 +21,14 @@
         "name": "TypeScript",
         "count": 8,
         "bytes": 2665917,
-        "percent": 27.6,
+        "percent": 27.5,
         "color": "#3178c6"
       },
       {
         "name": "Rust",
         "count": 1,
-        "bytes": 1768104,
-        "percent": 18.3,
+        "bytes": 1792523,
+        "percent": 18.5,
         "color": "#dea584"
       },
       {
@@ -41,7 +41,7 @@
       {
         "name": "Python",
         "count": 5,
-        "bytes": 1024495,
+        "bytes": 1025404,
         "percent": 10.6,
         "color": "#3572A5"
       },
@@ -49,7 +49,7 @@
         "name": "Go",
         "count": 5,
         "bytes": 999678,
-        "percent": 10.4,
+        "percent": 10.3,
         "color": "#00add8"
       },
       {
@@ -63,7 +63,7 @@
         "name": "HTML",
         "count": 1,
         "bytes": 420333,
-        "percent": 4.4,
+        "percent": 4.3,
         "color": "#e34c26"
       },
       {
@@ -75,8 +75,8 @@
       }
     ],
     "contribution_streak": 367,
-    "total_contributions": 2037,
-    "total_commits": 1994,
+    "total_contributions": 2050,
+    "total_commits": 2007,
     "total_prs": 25,
     "total_issues": 2,
     "repos_contributed_to": 16,
@@ -836,8 +836,13 @@
           },
           {
             "date": "2026-12-29",
-            "count": 4,
-            "level": 2
+            "count": 17,
+            "level": 4
+          },
+          {
+            "date": "2026-12-30",
+            "count": 0,
+            "level": 0
           }
         ]
       }
@@ -851,7 +856,7 @@
       "description": "A powerful command-line interface (CLI) tool for LeetCode, enabling developers to fetch coding problems, submit solutions, manage accounts, and streamline competitive programming workflows directly from the terminal.",
       "html_url": "https://github.com/night-slayer18/leetcode-cli",
       "homepage": "https://night-slayer18.github.io/leetcode-cli/",
-      "stargazers_count": 62,
+      "stargazers_count": 63,
       "forks_count": 14,
       "language": "TypeScript",
       "lang_bytes": [
@@ -879,7 +884,7 @@
       ],
       "latest_release": "v3.6.3",
       "release_date": "2026-11-15T11:58:20Z",
-      "updated_at": "2026-12-28T08:45:37Z",
+      "updated_at": "2026-12-29T15:17:03Z",
       "featured": true,
       "isOpenSyntax": false
     },
